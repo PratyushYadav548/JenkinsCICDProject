@@ -161,14 +161,7 @@
         <type>Text</type>
     </nameField>
     <pluralLabel>Hiring Managers</pluralLabel>
-    <profileSearchLayouts>
-        <fields>NAME</fields>
-        <fields>Location_Name__c</fields>
-        <fields>Designation__c</fields>
-        <fields>Email_Address__c</fields>
-        <fields>Contact_Number__c</fields>
-        <profileName>System Administrator</profileName>
-    </profileSearchLayouts>
+    
     <searchLayouts></searchLayouts>
     <sharingModel>ReadWrite</sharingModel>
     <visibility>Public</visibility>
