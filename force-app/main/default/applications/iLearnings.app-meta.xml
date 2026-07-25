@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#0070D2</headerColor>
+        <logo>Screenshot_20250304_025249</logo>
+        <logoVersion>1</logoVersion>
+        <shouldOverrideOrgTheme>true</shouldOverrideOrgTheme>
+    </brand>
+    <description>This is a iLearnings  Internship Project</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>iLearnings</label>
+    <navType>Standard</navType>
+    <tabs>standard-Account</tabs>
+    <tabs>standard-ActiveScratchOrg</tabs>
+    <tabs>standard-Campaign</tabs>
+    <tabs>standard-Case</tabs>
+    <tabs>standard-Contact</tabs>
+    <tabs>standard-Today</tabs>
+    <tabs>standard-Task</tabs>
+    <tabs>standard-Lead</tabs>
+    <tabs>Employees__c</tabs>
+    <tabs>Client__c</tabs>
+    <tabs>Trainer__c</tabs>
+    <tabs>Country__c</tabs>
+    <tabs>Hotel__c</tabs>
+    <tabs>Booking__c</tabs>
+    <tabs>Room__c</tabs>
+    <tabs>Guest_Request__c</tabs>
+    <tabs>Project__c</tabs>
+    <tabs>Employee__c</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>iLearnings_UtilityBar</utilityBar>
+</CustomApplication>
