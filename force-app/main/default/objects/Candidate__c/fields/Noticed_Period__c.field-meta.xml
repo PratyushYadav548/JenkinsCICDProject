@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Noticed_Period__c</fullName>
+    <label>Noticed Period</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Imediate</fullName>
+                <default>false</default>
+                <label>Imediate</label>
+            </value>
+            <value>
+                <fullName>One Week</fullName>
+                <default>false</default>
+                <label>One Week</label>
+            </value>
+            <value>
+                <fullName>Two Weeks</fullName>
+                <default>false</default>
+                <label>Two Weeks</label>
+            </value>
+            <value>
+                <fullName>15 days</fullName>
+                <default>false</default>
+                <label>15 days</label>
+            </value>
+            <value>
+                <fullName>1 Months</fullName>
+                <default>false</default>
+                <label>1 Months</label>
+            </value>
+            <value>
+                <fullName>2 Months</fullName>
+                <default>false</default>
+                <label>2 Months</label>
+            </value>
+            <value>
+                <fullName>3 Months</fullName>
+                <default>false</default>
+                <label>3 Months</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
